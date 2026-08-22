@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: start;
+    align-items: flex-start;
+}
+
+.title {
+    font-weight: lighter;
+    margin-top: 0
+}
+
+.main-img {
+    box-shadow: 0px 2px 5px lightgray;
+    width: 300px;
+    margin-top: 20px;
+}
+
+.info-div {
+    width: 490px;
+    margin-left: 30px;
+    font-size: 14px;
+}
+
+.link-author-a {
+    color: #007185;
+}
+
+.ratings-img {
+    height: 20px
+}
+
+h2 {
+    font-size: 16px;
+}
+
+.breadcrumb-div ul {
+    list-style: none;
+    padding: 0;
+}
+
+.breadcrumb-div ul li {
+    display: inline;
+    color: #565959;
+    font-size: 15px;
+}
+
